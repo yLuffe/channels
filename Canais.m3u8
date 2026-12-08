@@ -1,0 +1,663 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/vinnyoliveira/epg-br/main/epg.xml.gz,https://www.open-epg.com/files/brazil.xml.gz" url-tvg="https://raw.githubusercontent.com/vinnyoliveira/epg-br/main/epg.xml.gz,https://www.open-epg.com/files/brazil.xml.gz"
+#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCanaldoBoi.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",Canal do Boi
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/89852.ts
+#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="RedeTV!" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeTV.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",RedeTV!
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9074.ts
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F91%2FTvBrasil2023.png%2F960px-TvBrasil2023.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Brasil (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/43030.ts
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil (324p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F91%2FTvBrasil2023.png%2F960px-TvBrasil2023.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Brasil (324p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/33013.ts
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVCamara.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Câmara
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/69905.ts
+#EXTINF:-1 tvg-id="" tvg-name="TV Cultura PA" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2F3.bp.blogspot.com%2F-qfKzrkmPnFo%2FXxLot0Cf8LI%2FAAAAAAAAGoQ%2Ff4-TQf4RNskA_Uc79CCcrVh4LBEbTmxgACK4BGAYYCw%2Fs1600%2FCULTURA.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Cultura PA
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/21022.ts
+#EXTINF:-1 tvg-id="TVDiario.br" tvg-name="TV Diário" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVDiario.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Diário
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/69243.ts
+#EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGazeta.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Gazeta (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/67852.ts
+#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justiça" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVJustica.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Justiça
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/69907.ts
+#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Rá-Tim-Bum (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVRaTimBum.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Rá-Tim-Bum (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9193.ts
+#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVSenado.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Canais | TV Aberta",TV Senado
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/69027.ts
+#EXTINF:-1 tvg-id="AnimalPlanet.br" tvg-name="Animal Planet" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2F2018_Animal_Planet_logo.svg%2F960px-2018_Animal_Planet_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Animal Planet
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/304493.ts
+#EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-name="Discovery Channel (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff1%2F2019_Discovery_logo.svg%2F960px-2019_Discovery_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Channel (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8736.ts
+#EXTINF:-1 tvg-id="DiscoveryHomeHealth.br" tvg-name="Discovery Home & Health (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FDiscoveryHomeHealth.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Home & Health (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8739.ts
+#EXTINF:-1 tvg-id="DiscoveryHomeHealth.br" tvg-name="Discovery Home & Health (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FDiscoveryHomeHealth.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Home & Health (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/30149.ts
+#EXTINF:-1 tvg-id="DiscoveryHomeHealth.br" tvg-name="Discovery Home & Health (540p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FDiscoveryHomeHealth.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Home & Health (540p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/20757.ts
+#EXTINF:-1 tvg-id="DiscoveryScience.br" tvg-name="Discovery Science (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fdtil.tmsimg.com%2Fassets%2Fs159107_ld_h15_aa.png%3Flock%3D720x540&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Science (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8745.ts
+#EXTINF:-1 tvg-id="DiscoveryScience.br" tvg-name="Discovery Science (540p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fdtil.tmsimg.com%2Fassets%2Fs159107_ld_h15_aa.png%3Flock%3D720x540&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Science (540p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13509.ts
+#EXTINF:-1 tvg-id="DiscoveryTheater.br" tvg-name="Discovery Theater (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FDiscoveryTheater.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Theater (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8751.ts
+#EXTINF:-1 tvg-id="DiscoveryTheater.br" tvg-name="Discovery Theater (540p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FDiscoveryTheater.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Theater (540p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13510.ts
+#EXTINF:-1 tvg-id="DiscoveryTurbo.br" tvg-name="Discovery Turbo (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fdtil.tmsimg.com%2Fassets%2Fs159108_ld_h15_aa.png%3Flock%3D720x540&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery Turbo (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8755.ts
+#EXTINF:-1 tvg-id="DiscoveryWorld.br" tvg-name="Discovery World (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FDiscoveryWorld.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery World (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/91398.ts
+#EXTINF:-1 tvg-id="DiscoveryWorld.br" tvg-name="Discovery World (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FDiscoveryWorld.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Discovery World (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13513.ts
+#EXTINF:-1 tvg-id="Hgtv.br" tvg-name="HGTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc5%2FHGTV_US_Logo_2015.svg%2F960px-HGTV_US_Logo_2015.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",HGTV
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/304506.ts
+#EXTINF:-1 tvg-id="History.br" tvg-name="History (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F01%2FHistory_%25282021%2529.svg%2F500px-History_%25282021%2529.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",History (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304496.ts
+#EXTINF:-1 tvg-id="History2.br" tvg-name="History 2" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc9%2FHistory2_logo_%25282022%2529.svg%2F500px-History2_logo_%25282022%2529.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",History 2
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/304501.ts
+#EXTINF:-1 tvg-id="InvestigationDiscovery.br" tvg-name="Investigação Discovery (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FInvestigationDiscoveryLogo2020.svg%2F960px-InvestigationDiscoveryLogo2020.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",Investigação Discovery (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8933.ts
+#EXTINF:-1 tvg-id="TLC.br" tvg-name="TLC (540p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FTLC_Logo.svg%2F960px-TLC_Logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Documentários | Ciência e história",TLC (540p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13511.ts
+#EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-name="Globoplay Novelas (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2Fm5TBCDL2%2FGloboplay-Novelas-1.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Novelas",Globoplay Novelas (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9216.ts
+#EXTINF:-1 tvg-id="GloboplayNovelas.br" tvg-name="Globoplay Novelas (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2Fm5TBCDL2%2FGloboplay-Novelas-1.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Novelas",Globoplay Novelas (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13496.ts
+#EXTINF:-1 tvg-id="TntNovelas.br" tvg-name="TNT Novelas (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F67%2FTNT_Novelas_2025.svg%2F1920px-TNT_Novelas_2025.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Novelas",TNT Novelas (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/275103.ts
+#EXTINF:-1 tvg-id="TntNovelas.br" tvg-name="TNT Novelas (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F67%2FTNT_Novelas_2025.svg%2F1920px-TNT_Novelas_2025.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Novelas",TNT Novelas (480p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/275101.ts
+#EXTINF:-1 tvg-id="Curta.br" tvg-name="Curta" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCurta.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",Curta
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/12948.ts
+#EXTINF:-1 tvg-id="EEntertainmentTelevision.br" tvg-name="E!" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEEntertainmentTelevision.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",E!
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8782.ts
+#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwww.fishtv.com%2Fpublic%2Fsite%2Fimages%2Flogos%2Ffishtv.svg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",Fish TV
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8807.ts
+#EXTINF:-1 tvg-id="FoodNetwork.br" tvg-name="Food Network" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F06%2FFood_Network_logo.svg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",Food Network
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13522.ts
+#EXTINF:-1 tvg-id="GNT.br" tvg-name="GNT (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fdtil.tmsimg.com%2Fassets%2Fs143090_ld_h15_aa.png%3Flock%3D720x540&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",GNT (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/66901.ts
+#EXTINF:-1 tvg-id="Lifetime.br" tvg-name="Lifetime (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9c%2FLogo_Lifetime_2020.svg%2F960px-Logo_Lifetime_2020.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",Lifetime (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8943.ts
+#EXTINF:-1 tvg-id="ModoViagem.br" tvg-name="Modo Viagem (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FLogotipo_do_Modo_Viagem.svg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",Modo Viagem (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/92649.ts
+#EXTINF:-1 tvg-id="CanalOff.br" tvg-name="Off" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCanalOff.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Entretenimento | Variedades",Off
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8996.ts
+#EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FBandSports.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | BandSports",Band Sports (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8662.ts
+#EXTINF:-1 tvg-id="CazeTV.br" tvg-name="CazéTV (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCazeTV.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | CazéTV",CazéTV (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/245797.ts
+#EXTINF:-1 tvg-id="Combate.br" tvg-name="Combate (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCombate.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Combate",Combate (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8716.ts
+#EXTINF:-1 tvg-id="Combate.br" tvg-name="Combate (540p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCombate.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Combate",Combate (540p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13506.ts
+#EXTINF:-1 tvg-id="" tvg-name="Disney+ 01 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fassets.goal.com%2Fimages%2Fv3%2Fbltc36267b97b9cc101%2FDisneyAurora_Brand2024_f%2520%25282%2529.png%3Fupscale%3Dtrue%26width%3D1400&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Disney+",Disney+ 01 (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169095.ts
+#EXTINF:-1 tvg-id="" tvg-name="Disney+ 02" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fassets.goal.com%2Fimages%2Fv3%2Fbltc36267b97b9cc101%2FDisneyAurora_Brand2024_f%2520%25282%2529.png%3Fupscale%3Dtrue%26width%3D1400&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Disney+",Disney+ 02
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169096.ts
+#EXTINF:-1 tvg-id="" tvg-name="Disney+ 04" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fassets.goal.com%2Fimages%2Fv3%2Fbltc36267b97b9cc101%2FDisneyAurora_Brand2024_f%2520%25282%2529.png%3Fupscale%3Dtrue%26width%3D1400&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Disney+",Disney+ 04
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169098.ts
+#EXTINF:-1 tvg-id="" tvg-name="Disney+ 05" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fassets.goal.com%2Fimages%2Fv3%2Fbltc36267b97b9cc101%2FDisneyAurora_Brand2024_f%2520%25282%2529.png%3Fupscale%3Dtrue%26width%3D1400&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Disney+",Disney+ 05
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169099.ts
+#EXTINF:-1 tvg-id="ESPN.br" tvg-name="ESPN (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FESPN_wordmark.svg%2F960px-ESPN_wordmark.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/598916.ts
+#EXTINF:-1 tvg-id="ESPN.br" tvg-name="ESPN (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F2f%2FESPN_wordmark.svg%2F960px-ESPN_wordmark.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN (360p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/598913.ts
+#EXTINF:-1 tvg-id="Espn2.br" tvg-name="ESPN 2 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbf%2FESPN2_logo.svg%2F960px-ESPN2_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 2 (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8786.ts
+#EXTINF:-1 tvg-id="Espn2.br" tvg-name="ESPN 2 (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbf%2FESPN2_logo.svg%2F960px-ESPN2_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 2 (360p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13519.ts
+#EXTINF:-1 tvg-id="ESPN3.br" tvg-name="ESPN 3 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F51%2FESPN3_Logo.png%2F960px-ESPN3_Logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 3 (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8788.ts
+#EXTINF:-1 tvg-id="ESPN3.br" tvg-name="ESPN 3 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F51%2FESPN3_Logo.png%2F960px-ESPN3_Logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 3 (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/30074.ts
+#EXTINF:-1 tvg-id="ESPN3.br" tvg-name="ESPN 3 (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F51%2FESPN3_Logo.png%2F960px-ESPN3_Logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 3 (360p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13520.ts
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4 (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F78%2FESPN_4_logo.svg%2F960px-ESPN_4_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 4 (360p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/21647.ts
+#EXTINF:-1 tvg-id="Espn5.br" tvg-name="ESPN 5 (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEspn5.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 5 (360p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/20946.ts
+#EXTINF:-1 tvg-id="Espn6.br" tvg-name="ESPN 6 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEspn6.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ESPN",ESPN 6 (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8794.ts
+#EXTINF:-1 tvg-id="geTV.br" tvg-name="ge TV (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FSDW5y2ZY%2F2025-4960-ge-tv-logo-canais.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | ge TV",ge TV (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/1139277.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBO Max 07 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F62%2F1%2Fhbo-max-2025-logo-png_seeklogo-624677.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | HBO Max",HBO Max 07 (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/2474068.ts
+#EXTINF:-1 tvg-id="" tvg-name="HBO Max 08 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.seeklogo.com%2Flogo-png%2F62%2F1%2Fhbo-max-2025-logo-png_seeklogo-624677.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | HBO Max",HBO Max 08 (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/2474069.ts
+#EXTINF:-1 tvg-id="Premiere2.br" tvg-name="Premiere 2 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 2 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9022.ts
+#EXTINF:-1 tvg-id="Premiere3.br" tvg-name="Premiere 3 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 3 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/69031.ts
+#EXTINF:-1 tvg-id="Premiere4.br" tvg-name="Premiere 4 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 4 (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108295.ts
+#EXTINF:-1 tvg-id="Premiere4.br" tvg-name="Premiere 4 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 4 (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/108297.ts
+#EXTINF:-1 tvg-id="Premiere5.br" tvg-name="Premiere 5 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 5 (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/108301.ts
+#EXTINF:-1 tvg-id="Premiere5.br" tvg-name="Premiere 5 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 5 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108303.ts
+#EXTINF:-1 tvg-id="Premiere6.br" tvg-name="Premiere 6 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 6 (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108307.ts
+#EXTINF:-1 tvg-id="Premiere6.br" tvg-name="Premiere 6 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 6 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108309.ts
+#EXTINF:-1 tvg-id="Premiere7.br" tvg-name="Premiere 7 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 7 (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/108313.ts
+#EXTINF:-1 tvg-id="Premiere7.br" tvg-name="Premiere 7 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere 7 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108315.ts
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="Premiere Clubes (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere Clubes (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13583.ts
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="Premiere Clubes (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F20%2FPremiere_(2017)_logo.png%2F960px-Premiere_(2017)_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Premiere",Premiere Clubes (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/94194.ts
+#EXTINF:-1 tvg-id="" tvg-name="Prime Video 01 (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Ftopxz.live%2Flogos%2FPPV%2FPrimeVideo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Prime Video",Prime Video 01 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/292698.ts
+#EXTINF:-1 tvg-id="" tvg-name="Prime Video 02 (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Ftopxz.live%2Flogos%2FPPV%2FPrimeVideo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Prime Video",Prime Video 02 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/121180.ts
+#EXTINF:-1 tvg-id="" tvg-name="Prime Video 05 (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Ftopxz.live%2Flogos%2FPPV%2FPrimeVideo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | Prime Video",Prime Video 05 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/246819.ts
+#EXTINF:-1 tvg-id="SporTV.br" tvg-name="SporTV (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSporTV.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | SporTV",SporTV (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9107.ts
+#EXTINF:-1 tvg-id="SporTV.br" tvg-name="SporTV (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSporTV.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | SporTV",SporTV (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9111.ts
+#EXTINF:-1 tvg-id="SporTV.br" tvg-name="SporTV (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSporTV.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | SporTV",SporTV (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/69096.ts
+#EXTINF:-1 tvg-id="SporTV2.br" tvg-name="SporTV 2 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSporTV2.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | SporTV",SporTV 2 (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/30123.ts
+#EXTINF:-1 tvg-id="SporTV2.br" tvg-name="SporTV 2 (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSporTV2.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | SporTV",SporTV 2 (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13586.ts
+#EXTINF:-1 tvg-id="SporTV3.br" tvg-name="SporTV 3 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSporTV3.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | SporTV",SporTV 3 (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9105.ts
+#EXTINF:-1 tvg-id="" tvg-name="UFC Fight Pass 01" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimg.magnific.com%2Fvetores-premium%2Flogotipo-bonito-do-ufc-sports_1302235-5602.jpg%3Fsemt%3Dais_hybrid%26w%3D740%26q%3D80&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | UFC Fight Pass",UFC Fight Pass 01
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/2403505.ts
+#EXTINF:-1 tvg-id="" tvg-name="UFC Fight Pass 02 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimg.magnific.com%2Fvetores-premium%2Flogotipo-bonito-do-ufc-sports_1302235-5602.jpg%3Fsemt%3Dais_hybrid%26w%3D740%26q%3D80&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | UFC Fight Pass",UFC Fight Pass 02 (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/2403506.ts
+#EXTINF:-1 tvg-id="" tvg-name="UFC Fight Pass 03" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimg.magnific.com%2Fvetores-premium%2Flogotipo-bonito-do-ufc-sports_1302235-5602.jpg%3Fsemt%3Dais_hybrid%26w%3D740%26q%3D80&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | UFC Fight Pass",UFC Fight Pass 03
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/2403507.ts
+#EXTINF:-1 tvg-id="Xsports.br" tvg-name="X Sports (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3f%2FXsports_logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Esportes | X Sports",X Sports (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/631630.ts
+#EXTINF:-1 tvg-id="" tvg-name="Cine SKY 01" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2F1.bp.blogspot.com%2F-hUNENZa3e1c%2FXmRJ79iDRvI%2FAAAAAAAACTc%2FnZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw%2Fs400%2FCINE%252BSKI.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cine SKY",Cine SKY 01
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13071.ts
+#EXTINF:-1 tvg-id="" tvg-name="Cine SKY 02" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2F1.bp.blogspot.com%2F-hUNENZa3e1c%2FXmRJ79iDRvI%2FAAAAAAAACTc%2FnZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw%2Fs400%2FCINE%252BSKI.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cine SKY",Cine SKY 02
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13072.ts
+#EXTINF:-1 tvg-id="" tvg-name="Cine SKY 03" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2F1.bp.blogspot.com%2F-hUNENZa3e1c%2FXmRJ79iDRvI%2FAAAAAAAACTc%2FnZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw%2Fs400%2FCINE%252BSKI.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cine SKY",Cine SKY 03
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13073.ts
+#EXTINF:-1 tvg-id="" tvg-name="Cine SKY 05 (1080p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2F1.bp.blogspot.com%2F-hUNENZa3e1c%2FXmRJ79iDRvI%2FAAAAAAAACTc%2FnZdJE1gqWHE930T2lF41jaW0gazwKwfDwCK4BGAYYCw%2Fs400%2FCINE%252BSKI.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cine SKY",Cine SKY 05 (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13075.ts
+#EXTINF:-1 tvg-id="AE.br" tvg-name="A&E (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa3%2FA%2526E_Network_%2528Australia%2529_logo.svg%2F960px-A%2526E_Network_%2528Australia%2529_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",A&E (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/23156.ts
+#EXTINF:-1 tvg-id="AE.br" tvg-name="A&E (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa3%2FA%2526E_Network_%2528Australia%2529_logo.svg%2F960px-A%2526E_Network_%2528Australia%2529_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",A&E (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/23157.ts
+#EXTINF:-1 tvg-id="AE.br" tvg-name="A&E (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa3%2FA%2526E_Network_%2528Australia%2529_logo.svg%2F960px-A%2526E_Network_%2528Australia%2529_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",A&E (360p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13497.ts
+#EXTINF:-1 tvg-id="Amc.br" tvg-name="AMC (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",AMC (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/23688.ts
+#EXTINF:-1 tvg-id="Amc.br" tvg-name="AMC (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FAMC_logo_2019.svg%2F960px-AMC_logo_2019.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",AMC (360p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13498.ts
+#EXTINF:-1 tvg-id="Arte1.br" tvg-name="Arte 1" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FArte1.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Arte 1
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/67512.ts
+#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F52%2FAXN_logo_%25282015%2529.svg%2F960px-AXN_logo_%25282015%2529.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",AXN
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/23691.ts
+#EXTINF:-1 tvg-id="CanalBrasil.br" tvg-name="Canal Brasil (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCanalBrasil.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Canal Brasil (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8691.ts
+#EXTINF:-1 tvg-id="Cinemax.br" tvg-name="Cinemax (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCinemax.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Cinemax (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8708.ts
+#EXTINF:-1 tvg-id="Cinemax.br" tvg-name="Cinemax (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCinemax.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Cinemax (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8709.ts
+#EXTINF:-1 tvg-id="Cinemax.br" tvg-name="Cinemax (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FCinemax.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Cinemax (480p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13505.ts
+#EXTINF:-1 tvg-id="Megapix.br" tvg-name="Megapix (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FMegapix.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Megapix (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/43933.ts
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FSony_Channel_Logo.png%2F960px-Sony_Channel_Logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Sony Channel (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9098.ts
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FSony_Channel_Logo.png%2F960px-Sony_Channel_Logo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Sony Channel (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13584.ts
+#EXTINF:-1 tvg-id="Space.br" tvg-name="Space (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1a%2FSpaceLogo.svg%2F960px-SpaceLogo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Space (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/108181.ts
+#EXTINF:-1 tvg-id="Space.br" tvg-name="Space (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1a%2FSpaceLogo.svg%2F960px-SpaceLogo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Space (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9102.ts
+#EXTINF:-1 tvg-id="Space.br" tvg-name="Space (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1a%2FSpaceLogo.svg%2F960px-SpaceLogo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Space (360p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13585.ts
+#EXTINF:-1 tvg-id="StudioUniversal.br" tvg-name="Studio Universal (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FStudioUniversal.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Studio Universal (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9115.ts
+#EXTINF:-1 tvg-id="StudioUniversal.br" tvg-name="Studio Universal (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FStudioUniversal.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Studio Universal (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9117.ts
+#EXTINF:-1 tvg-id="Tnt.br" tvg-name="TNT (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",TNT (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/594023.ts
+#EXTINF:-1 tvg-id="Tnt.br" tvg-name="TNT (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",TNT (360p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/594021.ts
+#EXTINF:-1 tvg-id="TntSeries.br" tvg-name="TNT Séries (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTntSeries.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",TNT Séries (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9144.ts
+#EXTINF:-1 tvg-id="TntSeries.br" tvg-name="TNT Séries (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTntSeries.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",TNT Séries (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9145.ts
+#EXTINF:-1 tvg-id="TntSeries.br" tvg-name="TNT Séries (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTntSeries.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",TNT Séries (480p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/24156.ts
+#EXTINF:-1 tvg-id="TVUniversal.br" tvg-name="Universal Channel (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F42%2FUniversal_TV_logo.svg%2F960px-Universal_TV_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Universal Channel (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/21682.ts
+#EXTINF:-1 tvg-id="TVUniversal.br" tvg-name="Universal Channel (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F42%2FUniversal_TV_logo.svg%2F960px-Universal_TV_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Universal Channel (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9212.ts
+#EXTINF:-1 tvg-id="TVUniversal.br" tvg-name="Universal Channel (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F42%2FUniversal_TV_logo.svg%2F960px-Universal_TV_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Universal Channel (432p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/21683.ts
+#EXTINF:-1 tvg-id="WarnerChannel.br" tvg-name="Warner Channel (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb0%2FWarner_Channel_2026.svg%2F960px-Warner_Channel_2026.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Cinema e séries",Warner Channel (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9220.ts
+#EXTINF:-1 tvg-id="HBO.br" tvg-name="HBO (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fde%2FHBO_logo.svg%2F960px-HBO_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8902.ts
+#EXTINF:-1 tvg-id="HBO.br" tvg-name="HBO (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fde%2FHBO_logo.svg%2F960px-HBO_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8903.ts
+#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FHBO2_logo.svg%2F960px-HBO2_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO 2 (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8897.ts
+#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FHBO2_logo.svg%2F960px-HBO2_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO 2 (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8898.ts
+#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2 (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6c%2FHBO2_logo.svg%2F960px-HBO2_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO 2 (480p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13529.ts
+#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO Family (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FHBO_Family.svg%2F960px-HBO_Family.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Family (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8901.ts
+#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO Family (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FHBO_Family.svg%2F960px-HBO_Family.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Family (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8900.ts
+#EXTINF:-1 tvg-id="HBOFamily.br" tvg-name="HBO Family (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F22%2FHBO_Family.svg%2F960px-HBO_Family.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Family (480p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13530.ts
+#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO Mundi (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe1%2FHBO_Mundi.svg%2F960px-HBO_Mundi.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Mundi (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8904.ts
+#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO Mundi (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe1%2FHBO_Mundi.svg%2F960px-HBO_Mundi.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Mundi (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13531.ts
+#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO Plus (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff9%2FLogohboplus2019.svg%2F960px-Logohboplus2019.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Plus (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/24592.ts
+#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO Plus (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff9%2FLogohboplus2019.svg%2F960px-Logohboplus2019.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Plus (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/11771.ts
+#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO Pop (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1b%2FHBO_Pop.svg%2F960px-HBO_Pop.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Pop (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/24593.ts
+#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO Pop (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1b%2FHBO_Pop.svg%2F960px-HBO_Pop.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Pop (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8911.ts
+#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO Pop (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1b%2FHBO_Pop.svg%2F960px-HBO_Pop.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Pop (480p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13533.ts
+#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO Signature (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9e%2FHBO_Signature.svg%2F960px-HBO_Signature.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Signature (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8912.ts
+#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO Signature (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9e%2FHBO_Signature.svg%2F960px-HBO_Signature.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Signature (480p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13534.ts
+#EXTINF:-1 tvg-id="HBOXtreme.br" tvg-name="HBO Xtreme (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwww.vertvcable.com%2Fwp-content%2Fuploads%2F2022%2F02%2Fhboextreme.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | HBO",HBO Xtreme (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8916.ts
+#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineAction.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Action (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/594856.ts
+#EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineAction.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Action (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9127.ts
+#EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="Telecine Cult (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineCult.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Cult (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/11770.ts
+#EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="Telecine Cult (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineCult.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Cult (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/24534.ts
+#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="Telecine Fun (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineFun.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Fun (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9129.ts
+#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="Telecine Fun (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineFun.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Fun (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9130.ts
+#EXTINF:-1 tvg-id="TelecineFun.br" tvg-name="Telecine Fun (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineFun.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Fun (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/24535.ts
+#EXTINF:-1 tvg-id="TelecinePipoca.br" tvg-name="Telecine Pipoca (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecinePipoca.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Pipoca (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/594855.ts
+#EXTINF:-1 tvg-id="TelecinePipoca.br" tvg-name="Telecine Pipoca (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecinePipoca.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Pipoca (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9132.ts
+#EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="Telecine Premium (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecinePremium.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Premium (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9133.ts
+#EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="Telecine Premium (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecinePremium.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Premium (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9134.ts
+#EXTINF:-1 tvg-id="TelecinePremium.br" tvg-name="Telecine Premium (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecinePremium.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Premium (480p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/24537.ts
+#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="Telecine Touch (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineTouch.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Touch (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9135.ts
+#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="Telecine Touch (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineTouch.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Touch (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9136.ts
+#EXTINF:-1 tvg-id="TelecineTouch.br" tvg-name="Telecine Touch (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTelecineTouch.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Filmes | Telecine",Telecine Touch (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/24538.ts
+#EXTINF:-1 tvg-id="CartoonNetwork.br" tvg-name="Cartoon Network (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Cartoon Network (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/38015.ts
+#EXTINF:-1 tvg-id="CartoonNetwork.br" tvg-name="Cartoon Network (480p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Cartoon Network (480p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13504.ts
+#EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="Cartoonito (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa5%2FCartoonito_-_Logo_2021.svg%2F960px-Cartoonito_-_Logo_2021.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Cartoonito (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8687.ts
+#EXTINF:-1 tvg-id="Cartoonito.br" tvg-name="Cartoonito (360p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa5%2FCartoonito_-_Logo_2021.svg%2F960px-Cartoonito_-_Logo_2021.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Cartoonito (360p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13503.ts
+#EXTINF:-1 tvg-id="DiscoveryKids.br" tvg-name="Discovery Kids (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fdtil.tmsimg.com%2Fassets%2Fs159011_ld_h15_aa.png%3Flock%3D720x540&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Discovery Kids (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8743.ts
+#EXTINF:-1 tvg-id="Gloob.br" tvg-name="Gloob (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloob.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Gloob (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8887.ts
+#EXTINF:-1 tvg-id="Gloob.br" tvg-name="Gloob (540p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloob.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Gloob (540p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13526.ts
+#EXTINF:-1 tvg-id="Gloobinho.br" tvg-name="Gloobinho" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloobinho.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Gloobinho
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/69036.ts
+#EXTINF:-1 tvg-id="Tooncast.br" tvg-name="Tooncast (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTooncast.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Tooncast (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9150.ts
+#EXTINF:-1 tvg-id="WooHoo.br" tvg-name="Woohoo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FWooHoo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",Woohoo
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9224.ts
+#EXTINF:-1 tvg-id="Zoomoo.br" tvg-name="ZooMoo Kids" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FZoomoo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Infantil | Canais infantis",ZooMoo Kids
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9230.ts
+#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews TV (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2F0jVZBFp%2Fu8ya-iw-R-400x400.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",BandNews TV (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108367.ts
+#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5f%2FCNN_Brasil.svg%2F960px-CNN_Brasil.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",CNN Brasil (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8711.ts
+#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5f%2FCNN_Brasil.svg%2F960px-CNN_Brasil.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",CNN Brasil (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8712.ts
+#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboNews.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",GloboNews (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8853.ts
+#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboNews.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",GloboNews (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8854.ts
+#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboNews.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",GloboNews (432p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/13523.ts
+#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FJovem_Pan_logo_2018.svg%2F960px-Jovem_Pan_logo_2018.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",Jovem Pan News (1080p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/107918.ts
+#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FJovem_Pan_logo_2018.svg%2F960px-Jovem_Pan_logo_2018.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",Jovem Pan News (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/167984.ts
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRecordNews.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",Record News (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9058.ts
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRecordNews.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",Record News (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9057.ts
+#EXTINF:-1 tvg-id="" tvg-name="Record News SC" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2F1.bp.blogspot.com%2F-XLsOZ60zFmY%2FXk70eb1f_EI%2FAAAAAAAACGY%2FAxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ%2Fs1600%2Frecord.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",Record News SC
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/241179.ts
+#EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F42%2FSBT_News_2025.svg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Notícias | Brasil",SBT News
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/1129619.ts
+#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="Canção Nova" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVCancaoNova.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",Canção Nova
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/117823.ts
+#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="Evangelizar" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVEvangelizar.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",Evangelizar
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/20532.ts
+#EXTINF:-1 tvg-id="NovoTempo.br" tvg-name="Novo Tempo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FNovoTempo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",Novo Tempo
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/21019.ts
+#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F3239.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",Rede Gospel
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9069.ts
+#EXTINF:-1 tvg-id="RedeSuper.br" tvg-name="Rede Super" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeSuper.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",Rede Super
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/210171.ts
+#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeVida.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",Rede Vida (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9076.ts
+#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRITTV.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",RIT TV
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/124550.ts
+#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVAparecida.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",TV Aparecida (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/66680.ts
+#EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVPaiEterno.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="Religião | Canais religiosos",TV Pai Eterno
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1165872.ts
+#EXTINF:-1 tvg-id="BandBahia.br" tvg-name="Band Bahia (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FBandBahia.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Band e afiliadas",Band Bahia (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1166299.ts
+#EXTINF:-1 tvg-id="BandCampinas.br" tvg-name="Band Campinas" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FBandCampinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Band e afiliadas",Band Campinas
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/20522.ts
+#EXTINF:-1 tvg-id="BandRJ.br" tvg-name="Band RJ (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F13859.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Band e afiliadas",Band RJ (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/20524.ts
+#EXTINF:-1 tvg-id="BandRS.br" tvg-name="Band RS (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FBandRS.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Band e afiliadas",Band RS (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/72575.ts
+#EXTINF:-1 tvg-id="Band.br" tvg-name="Band SP (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FBand.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Band e afiliadas",Band SP (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/8660.ts
+#EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="Globo (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fbf%2FGlobo_2024.svg%2F960px-Globo_2024.svg.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/118263.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo Amazônica Cruzeiro Acre (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonica.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Amazônica Cruzeiro Acre (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168962.ts
+#EXTINF:-1 tvg-id="TVMacapa.br" tvg-name="Globo Amazônica Macapá (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14434.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Amazônica Macapá (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168928.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaRioBranco.br" tvg-name="Globo Amazônica Rio Branco" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonicaRioBranco.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Amazônica Rio Branco
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168930.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaPortoVelho.br" tvg-name="Globo Amazônica RO (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonicaPortoVelho.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Amazônica RO (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168961.ts
+#EXTINF:-1 tvg-id="TVSantaCruz.br" tvg-name="Globo Bahia Santa Cruz (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14475.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Bahia Santa Cruz (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168963.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo Bahia VDC (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Bahia VDC (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168964.ts
+#EXTINF:-1 tvg-id="RedeAmazonicaBoaVista.br" tvg-name="Globo Boa Vista Roraima (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonicaBoaVista.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Boa Vista Roraima (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168931.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo Cacoal" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonica.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Cacoal
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168965.ts
+#EXTINF:-1 tvg-id="TVCentroAmericaCuiaba.br" tvg-name="Globo Centro América (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14377.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Centro América (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168966.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo Divinópolis (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVIntegracao.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Divinópolis (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168969.ts
+#EXTINF:-1 tvg-id="EPTVCampinaseregiao.br" tvg-name="Globo EPTV Campinas (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEPTVCampinaseregiao.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo EPTV Campinas (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168970.ts
+#EXTINF:-1 tvg-id="EPTVCampinaseregiao.br" tvg-name="Globo EPTV Campinas (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEPTVCampinaseregiao.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo EPTV Campinas (432p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168972.ts
+#EXTINF:-1 tvg-id="EPTVRibeiraoPretoeregiao.br" tvg-name="Globo EPTV Ribeirão Preto (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEPTVRibeiraoPretoeregiao.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo EPTV Ribeirão Preto (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168973.ts
+#EXTINF:-1 tvg-id="EPTVSuldeMinas.br" tvg-name="Globo EPTV Sul de Minas (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEPTVSuldeMinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo EPTV Sul de Minas (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168933.ts
+#EXTINF:-1 tvg-id="EPTVSuldeMinas.br" tvg-name="Globo EPTV Sul de Minas (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FEPTVSuldeMinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo EPTV Sul de Minas (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168934.ts
+#EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="Globo Inter Cabugi (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FInterTVCabugi.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter Cabugi (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168975.ts
+#EXTINF:-1 tvg-id="InterTVCabugi.br" tvg-name="Globo Inter Cabugi (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FInterTVCabugi.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter Cabugi (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168976.ts
+#EXTINF:-1 tvg-id="GloboInternacional.br" tvg-name="Globo Inter PT (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboInternacional.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter PT (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168978.ts
+#EXTINF:-1 tvg-id="InterTVAltoLitoral.br" tvg-name="Globo Inter TV Alto Litoral (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FInterTVAltoLitoral.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter TV Alto Litoral (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168922.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo Inter TV Coronel Fabriciano (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FHG2DM8G%2FIMG-20230705-153952.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter TV Coronel Fabriciano (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168979.ts
+#EXTINF:-1 tvg-id="InterTVCostaBranca.br" tvg-name="Globo Inter TV Costa Branca (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FInterTVCostaBranca.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter TV Costa Branca (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168980.ts
+#EXTINF:-1 tvg-id="InterTvDosVales.br" tvg-name="Globo Inter TV dos Vales (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FInterTvDosVales.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter TV dos Vales (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168983.ts
+#EXTINF:-1 tvg-id="InterTVGrandeMinas.br" tvg-name="Globo Inter TV Grande Minas (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FInterTVGrandeMinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter TV Grande Minas (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168935.ts
+#EXTINF:-1 tvg-id="InterTVGrandeMinas.br" tvg-name="Globo Inter TV Grande Minas (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FInterTVGrandeMinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Inter TV Grande Minas (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168936.ts
+#EXTINF:-1 tvg-id="TVGloboMinas.br" tvg-name="Globo Minas (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboMinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Minas (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168938.ts
+#EXTINF:-1 tvg-id="TVGloboMinas.br" tvg-name="Globo Minas (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboMinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Minas (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168939.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo Nacional (1080p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Nacional (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168984.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo Now (1080p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Now (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168985.ts
+#EXTINF:-1 tvg-id="NSCTVCentroOeste.br" tvg-name="Globo NSC Centro Oeste (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FNSCTVCentroOeste.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC Centro Oeste (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168986.ts
+#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="Globo NSC TV Blumenau (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14093.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC TV Blumenau (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168990.ts
+#EXTINF:-1 tvg-id="NSCTVBlumenau.br" tvg-name="Globo NSC TV Blumenau (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14093.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC TV Blumenau (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168991.ts
+#EXTINF:-1 tvg-id="NSCTVChapeco.br" tvg-name="Globo NSC TV Chapecó" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FNSCTVChapeco.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC TV Chapecó
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168992.ts
+#EXTINF:-1 tvg-id="NSCTVCriciuma.br" tvg-name="Globo NSC TV Criciúma (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FNSCTVCriciuma.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC TV Criciúma (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168993.ts
+#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="Globo NSC TV Florianópolis (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FNSCTVFlorianopolis.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC TV Florianópolis (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168987.ts
+#EXTINF:-1 tvg-id="NSCTVFlorianopolis.br" tvg-name="Globo NSC TV Florianópolis (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FNSCTVFlorianopolis.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC TV Florianópolis (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168988.ts
+#EXTINF:-1 tvg-id="NSCTVJoinville.br" tvg-name="Globo NSC TV Joinville (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14098.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo NSC TV Joinville (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168994.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo RBS Passo Fundo" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRbsTv.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS Passo Fundo
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168995.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo RBS Santa Cruz (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRbsTv.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS Santa Cruz (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168997.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo RBS TV Caxias do Sul (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRbsTv.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS TV Caxias do Sul (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168998.ts
+#EXTINF:-1 tvg-id="RbsTvErechimTvGlobo.br" tvg-name="Globo RBS TV Erechim (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRbsTvErechimTvGlobo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS TV Erechim (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169000.ts
+#EXTINF:-1 tvg-id="RBSTVPelotas.br" tvg-name="Globo RBS TV Pelotas" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRBSTVPelotas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS TV Pelotas
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169001.ts
+#EXTINF:-1 tvg-id="RBSTVPortoAlegre.br" tvg-name="Globo RBS TV Porto Alegre (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14143.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS TV Porto Alegre (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169002.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo RBS TV Santa Maria" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRbsTv.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS TV Santa Maria
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169004.ts
+#EXTINF:-1 tvg-id="RbsTvSantaRosaTvGlobo.br" tvg-name="Globo RBS TV Santa Rosa (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRbsTvSantaRosaTvGlobo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS TV Santa Rosa (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169005.ts
+#EXTINF:-1 tvg-id="GloboRbsTvUruguaiana.br" tvg-name="Globo RBS TV Uruguaiana (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboRbsTvUruguaiana.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RBS TV Uruguaiana (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169006.ts
+#EXTINF:-1 tvg-id="TVGloboNordeste.br" tvg-name="Globo Recife (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboNordeste.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Recife (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169067.ts
+#EXTINF:-1 tvg-id="TVGloboNordeste.br" tvg-name="Globo Recife (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboNordeste.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Recife (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169068.ts
+#EXTINF:-1 tvg-id="TVGloboNordeste.br" tvg-name="Globo Recife (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboNordeste.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Recife (432p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168943.ts
+#EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="Globo RJ (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboRiodeJaneiro.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RJ (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168919.ts
+#EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="Globo RJ (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboRiodeJaneiro.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RJ (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168920.ts
+#EXTINF:-1 tvg-id="TVGloboRiodeJaneiro.br" tvg-name="Globo RJ (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboRiodeJaneiro.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RJ (432p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168921.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo RJ Interior (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RJ Interior (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168924.ts
+#EXTINF:-1 tvg-id="TvGloboRpcCascavel.br" tvg-name="Globo RPC Cascavel" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvGloboRpcCascavel.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RPC Cascavel
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169007.ts
+#EXTINF:-1 tvg-id="RPCTVCuritiba.br" tvg-name="Globo RPC Curitiba (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRPCTVCuritiba.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RPC Curitiba (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169009.ts
+#EXTINF:-1 tvg-id="GloboRpcTvGuarapuava.br" tvg-name="Globo RPC Guarapuava (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboRpcTvGuarapuava.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RPC Guarapuava (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169012.ts
+#EXTINF:-1 tvg-id="RpcLondrina.br" tvg-name="Globo RPC Londrina (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRpcLondrina.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RPC Londrina (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169013.ts
+#EXTINF:-1 tvg-id="RPCTVMaringa.br" tvg-name="Globo RPC Maringá (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRPCTVMaringa.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RPC Maringá (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169015.ts
+#EXTINF:-1 tvg-id="RPCTVParanavai.br" tvg-name="Globo RPC Paranavaí (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRPCTVParanavai.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RPC Paranavaí (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169016.ts
+#EXTINF:-1 tvg-id="RPCPontaGrossa.br" tvg-name="Globo RPC Ponta Grossa" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14233.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo RPC Ponta Grossa
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169017.ts
+#EXTINF:-1 tvg-id="TVTEMSaoJosedoRioPreto.br" tvg-name="Globo São José do Rio Preto (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVTEMSaoJosedoRioPreto.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo São José do Rio Preto (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169020.ts
+#EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="Globo SP (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboSaoPaulo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo SP (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168916.ts
+#EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="Globo SP (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVGloboSaoPaulo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo SP (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168917.ts
+#EXTINF:-1 tvg-id="TVTapajos.br" tvg-name="Globo Tapajós Santarém" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVTapajos.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo Tapajós Santarém
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169022.ts
+#EXTINF:-1 tvg-id="TVAnhangueraGoiania.br" tvg-name="Globo TV Anhanguera Goiânia (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVAnhangueraGoiania.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Anhanguera Goiânia (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168944.ts
+#EXTINF:-1 tvg-id="TVAnhangueraGoiania.br" tvg-name="Globo TV Anhanguera Goiânia (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVAnhangueraGoiania.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Anhanguera Goiânia (432p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168946.ts
+#EXTINF:-1 tvg-id="GloboTvAnhangueraPalmas.br" tvg-name="Globo TV Anhanguera Tocantins" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboTvAnhangueraPalmas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Anhanguera Tocantins
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169025.ts
+#EXTINF:-1 tvg-id="TVAsaBranca.br" tvg-name="Globo TV Asa Branca" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVAsaBranca.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Asa Branca
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169026.ts
+#EXTINF:-1 tvg-id="TVBahia.br" tvg-name="Globo TV Bahia (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVBahia.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Bahia (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169027.ts
+#EXTINF:-1 tvg-id="TVBahia.br" tvg-name="Globo TV Bahia (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVBahia.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Bahia (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169028.ts
+#EXTINF:-1 tvg-id="GloboTvBelem.br" tvg-name="Globo TV Belém" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fiptv-epg.org%2Fimages%2FchPC0al374ZMvPrbvU0_d_NK2mEQ76lHLnC5fSuAXU11aDqBf6pW6ZOhOYLv6OuIPlswKle3bw38E4-lGMYUUXLNT75465vKeTQRv8tQsaOaNW4X&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Belém
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168947.ts
+#EXTINF:-1 tvg-id="TVBrasilia.br" tvg-name="Globo TV Brasília (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14364.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Brasília (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168949.ts
+#EXTINF:-1 tvg-id="TVBrasilia.br" tvg-name="Globo TV Brasília (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14364.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Brasília (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168950.ts
+#EXTINF:-1 tvg-id="TVCaboBranco.br" tvg-name="Globo TV Cabo Branco (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVCaboBranco.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Cabo Branco (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168951.ts
+#EXTINF:-1 tvg-id="GloboTvClubeTeresina.br" tvg-name="Globo TV Clube Piauí (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboTvClubeTeresina.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Clube Piauí (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169031.ts
+#EXTINF:-1 tvg-id="GloboTvFronteiraPresidentePrudente.br" tvg-name="Globo TV Fronteira Paulista (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboTvFronteiraPresidentePrudente.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Fronteira Paulista (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169034.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Gazeta Alagoas (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Gazeta Alagoas (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168953.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Guajará Mirim (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonica.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Guajará Mirim (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169036.ts
+#EXTINF:-1 tvg-id="TVIntegracaoAraxa.br" tvg-name="Globo TV Integração Araxá (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVIntegracaoAraxa.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Integração Araxá (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169037.ts
+#EXTINF:-1 tvg-id="TVIntegracaoItuiutaba.br" tvg-name="Globo TV Integração Ituitaba (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVIntegracaoItuiutaba.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Integração Ituitaba (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169038.ts
+#EXTINF:-1 tvg-id="TvIntegracaoJuizDeFora.br" tvg-name="Globo TV Integração Juiz de Fora (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvIntegracaoJuizDeFora.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Integração Juiz de Fora (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169040.ts
+#EXTINF:-1 tvg-id="TvIntegracaoUberaba.br" tvg-name="Globo TV Integração Uberaba (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvIntegracaoUberaba.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Integração Uberaba (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169042.ts
+#EXTINF:-1 tvg-id="TvIntegracaoUberlandia.br" tvg-name="Globo TV Integração Uberlândia (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvIntegracaoUberlandia.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Integração Uberlândia (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169044.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Itacoatiara (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonica.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Itacoatiara (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169045.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Ji-Paraná (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonica.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Ji-Paraná (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169046.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Liberal Altamira (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mitvstatic.com%2Fchannels%2Fglobo_m.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Liberal Altamira (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169047.ts
+#EXTINF:-1 tvg-id="GloboTvLiberalCastanhal.br" tvg-name="Globo TV Liberal Castanhal (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboTvLiberalCastanhal.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Liberal Castanhal (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169048.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Liberal Marabá (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mitvstatic.com%2Fchannels%2Fglobo_m.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Liberal Marabá (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169049.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Liberal Parauabebas (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mitvstatic.com%2Fchannels%2Fglobo_m.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Liberal Parauabebas (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169050.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Liberal Redenção (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn.mitvstatic.com%2Fchannels%2Fglobo_m.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Liberal Redenção (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169051.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Mirante Balsas" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Mirante Balsas
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169052.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Mirante Cocais (1080p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Mirante Cocais (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169053.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Mirante Cocais (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Mirante Cocais (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169054.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Mirante Imperatriz (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Mirante Imperatriz (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169055.ts
+#EXTINF:-1 tvg-id="TvMiranteSaoLuis.br" tvg-name="Globo TV Mirante São Luís (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvMiranteSaoLuis.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Mirante São Luís (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169056.ts
+#EXTINF:-1 tvg-id="TvMorena.br" tvg-name="Globo TV Morena (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvMorena.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Morena (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169059.ts
+#EXTINF:-1 tvg-id="TvMorena.br" tvg-name="Globo TV Morena (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvMorena.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Morena (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169060.ts
+#EXTINF:-1 tvg-id="TvMorenaCorumba.br" tvg-name="Globo TV Morena Corumbá (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvMorenaCorumba.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Morena Corumbá (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169058.ts
+#EXTINF:-1 tvg-id="TVMorenaPontaPora.br" tvg-name="Globo TV Morena Ponta Porã (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVMorenaPontaPora.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Morena Ponta Porã (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169061.ts
+#EXTINF:-1 tvg-id="TvOeste.br" tvg-name="Globo TV Oeste" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvOeste.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Oeste
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169063.ts
+#EXTINF:-1 tvg-id="GloboTvParaiba.br" tvg-name="Globo TV Paraíba" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboTvParaiba.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Paraíba
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169064.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Parintins (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRedeAmazonica.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Parintins (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169065.ts
+#EXTINF:-1 tvg-id="RbsTvBageGlobo.br" tvg-name="Globo TV RBS Bagé (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRbsTvBageGlobo.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV RBS Bagé (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169066.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV São Francisco (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV São Francisco (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169076.ts
+#EXTINF:-1 tvg-id="TVSergipe.br" tvg-name="Globo TV Sergipe (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVSergipe.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Sergipe (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169071.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Serra Mar (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Serra Mar (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169073.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Subaé BA (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Subaé BA (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169074.ts
+#EXTINF:-1 tvg-id="TVSudoeste.br" tvg-name="Globo TV Sudoeste (1080p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Sudoeste (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169075.ts
+#EXTINF:-1 tvg-id="TVTEMItapetininga.br" tvg-name="Globo TV TEM Itapetininga (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVTEMItapetininga.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV TEM Itapetininga (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169077.ts
+#EXTINF:-1 tvg-id="TVTEMSorocaba.br" tvg-name="Globo TV TEM Sorocaba (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVTEMSorocaba.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV TEM Sorocaba (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/2408947.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV TEM Taubaté (720p)" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2Fwww.fontedecanais.dev%2Flogos%2Fcanais%2Fglobo.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV TEM Taubaté (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169079.ts
+#EXTINF:-1 tvg-id="TvTribunaSantos.br" tvg-name="Globo TV Tribuna Santos (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvTribunaSantos.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Tribuna Santos (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169080.ts
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="Globo TV Vanguarda SJC (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvVanguarda.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Vanguarda SJC (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169081.ts
+#EXTINF:-1 tvg-id="TvVanguarda.br" tvg-name="Globo TV Vanguarda SJC (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvVanguarda.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Vanguarda SJC (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169082.ts
+#EXTINF:-1 tvg-id="" tvg-name="Globo TV Verdes Mares Cariri" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVVerdesMares.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Verdes Mares Cariri
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169084.ts
+#EXTINF:-1 tvg-id="GloboTvVerdesMaresFortaleza.br" tvg-name="Globo TV Verdes Mares CE (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboTvVerdesMaresFortaleza.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",Globo TV Verdes Mares CE (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169086.ts
+#EXTINF:-1 tvg-id="TvDiarioCe.br" tvg-name="TV Diário Fortaleza (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTvDiarioCe.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",TV Diário Fortaleza (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169089.ts
+#EXTINF:-1 tvg-id="TVDiarioMogidasCruzes.br" tvg-name="TV Diário Mogi das Cruzes (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVDiarioMogidasCruzes.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",TV Diário Mogi das Cruzes (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169032.ts
+#EXTINF:-1 tvg-id="GloboTvGazeteVitoria.br" tvg-name="TV Gazeta Vitória ES (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FGloboTvGazeteVitoria.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",TV Gazeta Vitória ES (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168959.ts
+#EXTINF:-1 tvg-id="TVRioSul.br" tvg-name="TV Rio Sul (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVRioSul.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",TV Rio Sul (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169070.ts
+#EXTINF:-1 tvg-id="TVTEMBauru.br" tvg-name="TV TEM Bauru (432p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVTEMBauru.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Globo e afiliadas",TV TEM Bauru (432p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1169094.ts
+#EXTINF:-1 tvg-id="RecordBahia.br" tvg-name="Record Bahia (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F1%2F13%2FLogotipo_da_RecordTV_Itapoan.png%2F500px-Logotipo_da_RecordTV_Itapoan.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Bahia (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/291649.ts
+#EXTINF:-1 tvg-id="RecordTVBelem.br" tvg-name="Record Belém" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRecordTVBelem.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Belém
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/241952.ts
+#EXTINF:-1 tvg-id="RecordTVBrasilia.br" tvg-name="Record Brasília (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRecordTVBrasilia.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Brasília (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/12988.ts
+#EXTINF:-1 tvg-id="" tvg-name="Record Cabrália (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F2%2F25%2FRecordCabralia.jpg%2F500px-RecordCabralia.jpg&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Cabrália (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/291660.ts
+#EXTINF:-1 tvg-id="RecordTVGoias.br" tvg-name="Record Goiás (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRecordTVGoias.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Goiás (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/106097.ts
+#EXTINF:-1 tvg-id="RecordTVMinas.br" tvg-name="Record Minas" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRecordTVMinas.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Minas
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/9055.ts
+#EXTINF:-1 tvg-id="" tvg-name="Record NDTV Santa Catarina" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fbasc.org.br%2Fimgs%2Fentities%2Fndtv.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record NDTV Santa Catarina
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/291659.ts
+#EXTINF:-1 tvg-id="RecordTVRio.br" tvg-name="Record RJ (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2Fc%2Fce%2FLogotipo_da_RecordTV_Rio.png%2F500px-Logotipo_da_RecordTV_Rio.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record RJ (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/106095.ts
+#EXTINF:-1 tvg-id="RecordRS.br" tvg-name="Record RS" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FRecordRS.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record RS
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/160052.ts
+#EXTINF:-1 tvg-id="TVAtalaia.br" tvg-name="Record Sergipe - Atalaia" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVAtalaia.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Sergipe - Atalaia
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/291656.ts
+#EXTINF:-1 tvg-id="Record.br" tvg-name="Record SP (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F1%2F10%2FLogotipo_da_Record.png%2F960px-Logotipo_da_Record.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record SP (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/594851.ts
+#EXTINF:-1 tvg-id="Record.br" tvg-name="Record SP (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fpt%2Fthumb%2F1%2F10%2FLogotipo_da_Record.png%2F960px-Logotipo_da_Record.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record SP (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/12888.ts
+#EXTINF:-1 tvg-id="TVTropical.br" tvg-name="Record Tropical" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVTropical.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record Tropical
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/225833.ts
+#EXTINF:-1 tvg-id="" tvg-name="Record TV Paraná" tvg-logo="https://wsrv.nl/?url=http%3A%2F%2F1.bp.blogspot.com%2F-XLsOZ60zFmY%2FXk70eb1f_EI%2FAAAAAAAACGY%2FAxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ%2Fs1600%2Frecord.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | Record e afiliadas",Record TV Paraná
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/93892.ts
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT (1080p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSBTNacional.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT (1080p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9082.ts
+#EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSBTNacional.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT (720p)
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/594852.ts
+#EXTINF:-1 tvg-id="" tvg-name="SBT Aratu Bahia" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fabmp.com.br%2Fwp-content%2Fuploads%2F2016%2F10%2FTV-ARATU.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT Aratu Bahia
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/108770.ts
+#EXTINF:-1 tvg-id="TVJangadeiro.br" tvg-name="SBT Jangadeiro" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FTVJangadeiro.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT Jangadeiro
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/595274.ts
+#EXTINF:-1 tvg-id="SbtPr.br" tvg-name="SBT Parana" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSbtPr.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT Parana
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/88432.ts
+#EXTINF:-1 tvg-id="SBTPiaui.br" tvg-name="SBT Piaui (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.open-epg.com%2F14237.png&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT Piaui (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/131432.ts
+#EXTINF:-1 tvg-id="SbtRj.br" tvg-name="SBT RJ (720p)" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSbtRj.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT RJ (720p)
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/35844.ts
+#EXTINF:-1 tvg-id="SbtRs.br" tvg-name="SBT RS" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fvinnyoliveira.github.io%2Fepg-br-logos%2Flogos%2FSbtRs.br.webp&w=256&h=256&fit=contain&cbg=transparent&output=png&n=1" group-title="TV Aberta | SBT e afiliadas",SBT RS
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/91907.ts
